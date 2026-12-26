@@ -14,7 +14,7 @@ $derniers = $pdo->query(
 $horaires = [
     'Dimanche à mercredi' => '8h30 à 17h00',
     'Jeudi'               => '8h30 à 15h00',
-    'Vendredi et samedi'  => 'Fermé',
+    'Vendredi et samedi'  => 'Ouvert',
 ];
 
 $titre = 'Accueil';
