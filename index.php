@@ -12,9 +12,9 @@ $derniers = $pdo->query(
 
 // Horaires d'exemple : à remplacer par ceux de votre bibliothèque
 $horaires = [
-    'Dimanche à mercredi' => '8h30 à 17h00',
+    'Samedi à mercredi' => '8h30 à 17h00',
     'Jeudi'               => '8h30 à 15h00',
-    'Vendredi et samedi'  => 'Ouvert',
+    'Vendredi'  => 'Fermé',
 ];
 
 $titre = 'Accueil';
